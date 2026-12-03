@@ -1,11 +1,11 @@
 {
-    "name": "king_travel_ledger",
-    "short_name": "king_travel_ledger",
+    "name": "ကင်း (King) ခရီးသွားဝန်ဆောင်မှုလုပ်ငန်း",
+    "short_name": "ကင်း (King) ခရီးသွားဝန်ဆောင်မှုလုပ်ငန်း",
     "start_url": ".",
     "display": "standalone",
-    "background_color": "#0175C2",
-    "theme_color": "#0175C2",
-    "description": "A new Flutter project.",
+    "background_color": "#f5eebc",
+    "theme_color": "#000000",
+    "description": "ကင်း (King) ခရီးသွားဝန်ဆောင်မှုလုပ်ငန်း — Franchise Ledger Portal",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [
